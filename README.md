@@ -1,14 +1,7 @@
 # 走るか寝るかするメロス
 
-## 概要
+## 月曜日、8時17分。
 
-ティラノスクリプトのサンプルコード。
+ループ系謎解きゲーム。情報を集めてループを抜け出そう。
 
-* [テストプレイ](https://appi-github.github.io/tyrano_sample/)
-
-## ライセンス
-
-ここで作成されたスクリプト(`first.ks`)に関してはCC0。ティラノスクリプトについては[配布元](https://tyrano.jp/)のライセンスに従います。`docs/bgimage`以下にあるファイルは、Pexcelsからダウンロードしたものです。
-
-* `run.jpg` by Maksim Romashkin
-* `sleep.jpg` by Andrea Piacquadio
+- [プレイする](https://appi-github.github.io/monday_0817)
